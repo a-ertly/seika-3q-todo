@@ -47,7 +47,6 @@ npm run build
 
 `memo.html`、`memo-alt.html`、Firestore 練習ページはそのまま残しています。ログイン後の遷移先を最終課題の `todo.html` に変更しました。
 
-
 ---
 
 ## 過去の課題記録

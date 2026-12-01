@@ -1,4 +1,5 @@
 import './style.css';
+import './auth.css';
 import { onAuthStateChanged, signInWithEmailAndPassword } from 'firebase/auth';
 import { auth } from './firebase.js';
 import { showError } from './errors.js';
