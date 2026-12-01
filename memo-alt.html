@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>わたしのメモ</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px 20px;
+        font-family: sans-serif;
+        color: #283b35;
+        background: #f7f9f7;
+      }
+      main {
+        max-width: 680px;
+        margin: auto;
+      }
+      h1 {
+        font-size: 24px;
+        border-bottom: 2px solid #608574;
+        padding-bottom: 12px;
+      }
+      label {
+        display: block;
+        margin-bottom: 8px;
+      }
+      .entry {
+        display: flex;
+        gap: 8px;
+      }
+      input {
+        flex: 1;
+        min-width: 0;
+        padding: 9px;
+        font: inherit;
+        border: 1px solid #aebdb6;
+        border-radius: 3px;
+      }
+      button {
+        padding: 7px 12px;
+        font: inherit;
+        cursor: pointer;
+        border: 1px solid #aebdb6;
+        background: white;
+        border-radius: 3px;
+      }
+      #add {
+        background: #456b59;
+        color: white;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: wait;
+      }
+      .caption {
+        font-size: 13px;
+        color: #596d63;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 18px 0;
+        table-layout: fixed;
+      }
+      th,
+      td {
+        padding: 12px 8px;
+        text-align: left;
+        border-bottom: 1px solid #d4dfd8;
+        overflow-wrap: anywhere;
+      }
+      th {
+        background: #e9f0eb;
+        font-size: 14px;
+      }
+      th:nth-child(2) {
+        width: 130px;
+      }
+      th:last-child {
+        width: 64px;
+      }
+      time {
+        font-size: 12px;
+        color: #596d63;
+      }
+      #message {
+        min-height: 22px;
+        font-size: 14px;
+      }
+      #message.error {
+        color: #ae3030;
+      }
+      @media (max-width: 480px) {
+        body {
+          padding: 16px 12px;
+        }
+        th:nth-child(2) {
+          width: 86px;
+        }
+        th,
+        td {
+          padding: 10px 4px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>わたしのメモ</h1>
+      <form id="memo-form">
+        <label for="memo-text">メモを書く</label>
+        <div class="entry">
+          <input
+            id="memo-text"
+            required
+            maxlength="1000"
+            autocomplete="off"
+            placeholder="覚えておきたいこと"
+          /><button id="add">追加</button>
+        </div>
+      </form>
+      <p class="caption">作成日時の新しい順に表示します。</p>
+      <p id="message" role="status" aria-live="polite"></p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">内容</th>
+            <th scope="col">作成日時</th>
+            <th scope="col">操作</th>
+          </tr>
+        </thead>
+        <tbody id="memo-rows"></tbody>
+      </table>
+      <button id="reload" type="button">一覧を更新</button>
+      <script type="module" src="/src/memo-alt.js"></script>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>練習問題4：ユーザーを保存</title>
+  </head>
+  <body>
+    <main>
+      <h1>練習問題4：ユーザーを保存</h1>
+      <form id="save-form">
+        <label>ID<input name="id" required /></label
+        ><label>name<input name="name" required /></label
+        ><label
+          >age<input name="age" type="number" min="0" step="1" required
+        /></label>
+        <p>同じIDで保存すると、既存の内容が上書きされます。</p>
+        <button>保存</button>
+      </form>
+      <p id="status" role="status"></p>
+      <p id="error" role="alert"></p>
+      <p><a href="firestore.html">練習一覧に戻る</a></p>
+    </main>
+    <script type="module" src="/src/practice-set-doc.js"></script>
+  </body>
+</html>

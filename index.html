@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>マイTODO | サインイン</title>
+  </head>
+  <body>
+    <main>
+      <h1>マイTODO</h1>
+      <p>サインインして、自分のやることを管理しましょう。</p>
+      <p id="auth-status" role="status">ログイン状態を確認しています…</p>
+      <p id="error" role="alert" hidden></p>
+      <form id="form-sign-in">
+        <fieldset id="fields" disabled>
+          <label
+            ><span>メールアドレス</span
+            ><input
+              name="email"
+              type="email"
+              autocomplete="email"
+              required /></label
+          ><label
+            ><span>パスワード</span
+            ><input
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required /></label
+          ><button type="submit">サインイン</button>
+        </fieldset>
+      </form>
+      <p><a href="sign-up.html">新規登録はこちら</a></p>
+      <p><a href="firestore.html">Firestore 練習1〜4</a></p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

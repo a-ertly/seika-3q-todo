@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>アカウント情報</title>
+  </head>
+  <body>
+    <main>
+      <h1>アカウント情報</h1>
+      <p id="auth-status" role="status">ログイン状態を確認しています…</p>
+      <p id="error" role="alert" hidden></p>
+      <section id="account" hidden>
+        <form id="form-sign-out">
+          <fieldset id="fields" disabled>
+            <label
+              ><span>メールアドレス</span
+              ><input id="email" name="email" type="email" readonly /></label
+            ><button type="submit">サインアウト</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="/src/user.js"></script>
+  </body>
+</html>

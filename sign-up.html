@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>新規登録</title>
+  </head>
+  <body>
+    <main>
+      <h1>新規登録</h1>
+      <p id="auth-status" role="status">ログイン状態を確認しています…</p>
+      <p id="error" role="alert" hidden></p>
+      <form id="form-sign-up">
+        <fieldset id="fields" disabled>
+          <label
+            ><span>メールアドレス</span
+            ><input
+              name="email"
+              type="email"
+              autocomplete="email"
+              required /></label
+          ><label
+            ><span>パスワード</span
+            ><input
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              minlength="6"
+              required /></label
+          ><small>パスワードは6文字以上</small
+          ><button type="submit">サインアップ</button>
+        </fieldset>
+      </form>
+      <p><a href="index.html">サインインはこちら</a></p>
+    </main>
+    <script type="module" src="/src/sign-up.js"></script>
+  </body>
+</html>

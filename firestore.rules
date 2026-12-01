@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /todo/{userId}/items/{itemId} {
+      function owner() { return request.auth != null && request.auth.uid == userId; }
+      function validItem() {
+        return request.resource.data.keys().hasAll(['title', 'checked', 'time'])
+          && request.resource.data.keys().hasOnly(['title', 'checked', 'time'])
+          && request.resource.data.title is string
+          && request.resource.data.title.size() > 0
+          && request.resource.data.title.size() <= 200
+          && request.resource.data.checked is bool
+          && request.resource.data.time is timestamp;
+      }
+      allow read, delete: if owner();
+      allow create: if owner() && validItem() && request.resource.data.time == request.time;
+      allow update: if owner() && validItem() && request.resource.data.time == resource.data.time;
+    }
+  }
+}

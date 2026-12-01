@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>練習問題1：ユーザーを検索</title>
+  </head>
+  <body>
+    <main>
+      <h1>練習問題1：ユーザーを検索</h1>
+      <form id="search-form">
+        <label>ID<input name="id" required value="user-1" /></label
+        ><button>検索</button>
+      </form>
+      <p id="result"></p>
+      <p id="status" role="status"></p>
+      <p id="error" role="alert"></p>
+      <p><a href="firestore.html">練習一覧に戻る</a></p>
+    </main>
+    <script type="module" src="/src/practice-get-doc.js"></script>
+  </body>
+</html>

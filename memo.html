@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>メモアプリ</title>
+    <style>
+      body {
+        margin: 24px;
+        font-family: sans-serif;
+        color: #222;
+      }
+      main {
+        max-width: 600px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+      form {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      label {
+        width: 100%;
+      }
+      input {
+        flex: 1;
+        min-width: 160px;
+        padding: 6px;
+        font: inherit;
+      }
+      button {
+        padding: 5px 12px;
+        font: inherit;
+        cursor: pointer;
+      }
+      button:disabled {
+        cursor: wait;
+      }
+      ul {
+        padding: 0;
+        list-style: none;
+      }
+      li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        border-bottom: 1px solid #ddd;
+        padding: 12px 0;
+      }
+      .memo-body {
+        flex: 1;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      time {
+        display: block;
+        font-size: 12px;
+        color: #666;
+        margin-top: 4px;
+      }
+      #error {
+        color: #b00020;
+      }
+      p {
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>メモアプリ</h1>
+      <form id="memo-form">
+        <label for="memo-input">メモ</label
+        ><input
+          id="memo-input"
+          name="memo"
+          required
+          maxlength="1000"
+          autocomplete="off"
+          placeholder="メモを入力"
+        /><button id="add-button" type="submit">追加</button>
+      </form>
+      <p>作成日時の古い順に表示します。</p>
+      <p id="status" role="status"></p>
+      <p id="error" role="alert"></p>
+      <ul id="memo-list"></ul>
+      <button id="reload-button" type="button">再読み込み</button>
+      <p><a href="firestore.html">練習一覧に戻る</a></p>
+    </main>
+    <script type="module" src="/src/memo.js"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>わたしのメモ</title>
+    <style>body{color:#283b35;background:#f7f9f7;margin:0;padding:32px 20px;font-family:sans-serif}main{max-width:680px;margin:auto}h1{border-bottom:2px solid #608574;padding-bottom:12px;font-size:24px}label{margin-bottom:8px;display:block}.entry{gap:8px;display:flex}input{min-width:0;font:inherit;border:1px solid #aebdb6;border-radius:3px;flex:1;padding:9px}button{font:inherit;cursor:pointer;background:#fff;border:1px solid #aebdb6;border-radius:3px;padding:7px 12px}#add{color:#fff;background:#456b59}button:disabled{opacity:.5;cursor:wait}.caption{color:#596d63;font-size:13px}table{border-collapse:collapse;table-layout:fixed;width:100%;margin:18px 0}th,td{text-align:left;overflow-wrap:anywhere;border-bottom:1px solid #d4dfd8;padding:12px 8px}th{background:#e9f0eb;font-size:14px}th:nth-child(2){width:130px}th:last-child{width:64px}time{color:#596d63;font-size:12px}#message{min-height:22px;font-size:14px}#message.error{color:#ae3030}@media (width<=480px){body{padding:16px 12px}th:nth-child(2){width:86px}th,td{padding:10px 4px}}</style>
+    <script type="module" crossorigin src="./assets/memo-alt-CVEwU9uE.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/firebase-CBAZ81Ac.js">
+  </head>
+  <body>
+    <main>
+      <h1>わたしのメモ</h1>
+      <form id="memo-form">
+        <label for="memo-text">メモを書く</label>
+        <div class="entry">
+          <input
+            id="memo-text"
+            required
+            maxlength="1000"
+            autocomplete="off"
+            placeholder="覚えておきたいこと"
+          /><button id="add">追加</button>
+        </div>
+      </form>
+      <p class="caption">作成日時の新しい順に表示します。</p>
+      <p id="message" role="status" aria-live="polite"></p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">内容</th>
+            <th scope="col">作成日時</th>
+            <th scope="col">操作</th>
+          </tr>
+        </thead>
+        <tbody id="memo-rows"></tbody>
+      </table>
+      <button id="reload" type="button">一覧を更新</button>
+    </main>
+  </body>
+</html>
