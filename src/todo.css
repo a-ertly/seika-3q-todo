@@ -3,19 +3,17 @@
 }
 body {
   margin: 0;
-  color: #21372d;
-  background: #f4f7f5;
+  color: #222;
+  background: #fff;
   font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif;
   font-size: 16px;
   line-height: 1.6;
 }
 .todo-app {
-  max-width: 760px;
-  margin: 48px auto;
-  padding: 32px;
+  max-width: 680px;
+  margin: 32px auto;
+  padding: 0 20px;
   background: #fff;
-  border: 1px solid #dce5df;
-  border-radius: 12px;
 }
 header {
   display: flex;
@@ -25,21 +23,17 @@ header {
 }
 h1 {
   margin: 0;
-  font-size: 28px;
+  font-size: 24px;
 }
-.eyebrow,
 .help,
 #account {
-  color: #53685b;
+  color: #666;
   font-size: 14px;
-}
-.eyebrow {
-  margin: 0 0 4px;
 }
 #account {
   overflow-wrap: anywhere;
   padding-bottom: 20px;
-  border-bottom: 1px solid #e0e7e2;
+  border-bottom: 1px solid #ddd;
 }
 button,
 input {
@@ -47,14 +41,14 @@ input {
 }
 button {
   cursor: pointer;
-  border: 1px solid #b8cbbf;
-  border-radius: 6px;
-  padding: 8px 14px;
+  border: 1px solid #bbb;
+  border-radius: 3px;
+  padding: 6px 12px;
   background: #fff;
-  color: #234f3a;
+  color: #333;
 }
 button:hover {
-  background: #edf4ef;
+  background: #eee;
 }
 button:disabled {
   opacity: 0.55;
@@ -62,12 +56,12 @@ button:disabled {
 }
 input {
   min-width: 0;
-  padding: 10px 12px;
-  border: 1px solid #a7bbae;
-  border-radius: 6px;
+  padding: 7px 9px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
 }
 :focus-visible {
-  outline: 3px solid #7cab90;
+  outline: 3px solid #7299c7;
   outline-offset: 3px;
 }
 label {
@@ -86,8 +80,8 @@ label {
 #add-button,
 .filters button[aria-pressed='true'] {
   color: white;
-  background: #275d43;
-  border-color: #275d43;
+  background: #3b648b;
+  border-color: #3b648b;
 }
 .filters {
   display: flex;
@@ -96,7 +90,7 @@ label {
 }
 #list-status {
   font-size: 14px;
-  color: #53685b;
+  color: #666;
 }
 #todo-list {
   list-style: none;
@@ -104,7 +98,7 @@ label {
   margin: 0;
 }
 .todo-item {
-  border-top: 1px solid #e0e7e2;
+  border-top: 1px solid #ddd;
   padding: 16px 0;
 }
 .item-row {
@@ -115,7 +109,7 @@ label {
 .item-row input[type='checkbox'] {
   width: 20px;
   height: 20px;
-  accent-color: #275d43;
+  accent-color: #3b648b;
   flex-shrink: 0;
 }
 .item-row input[type='text'] {
@@ -123,12 +117,12 @@ label {
   width: 100%;
 }
 .todo-item.done input[type='text'] {
-  color: #667b6f;
+  color: #777;
   text-decoration: line-through;
 }
 .item-meta {
   margin: 5px 0 0 30px;
-  color: #53685b;
+  color: #666;
   font-size: 14px;
 }
 .delete {
@@ -143,7 +137,7 @@ label {
 }
 #empty {
   padding: 24px 0;
-  color: #53685b;
+  color: #666;
 }
 [hidden] {
   display: none !important;

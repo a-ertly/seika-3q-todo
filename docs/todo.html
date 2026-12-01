@@ -3,21 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>マイTODO</title>
-    <script type="module" crossorigin src="./assets/todo-CQKDu0li.js"></script>
+    <title>TODOリスト</title>
+    <script type="module" crossorigin src="./assets/todo-C5fOL860.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CBAZ81Ac.js">
-    <link rel="stylesheet" crossorigin href="./assets/todo-C4RKE_lQ.css">
+    <link rel="stylesheet" crossorigin href="./assets/todo-CVhZ1u-O.css">
   </head>
   <body>
     <main class="todo-app">
       <header>
         <div>
-          <p class="eyebrow">毎日を、ひとつずつ。</p>
-          <h1>マイTODO</h1>
+          <h1>TODOリスト</h1>
         </div>
         <button id="sign-out" type="button" disabled>サインアウト</button>
       </header>
-      <p id="account" hidden><span id="email"></span> のTODO</p>
+      <p id="account" hidden><span id="email"></span></p>
       <p id="auth-status" role="status">ログイン状態を確認しています…</p>
       <p id="error" role="alert" hidden></p>
       <section id="workspace" hidden aria-label="TODO管理">
@@ -45,10 +44,8 @@
         </div>
         <p id="list-status" role="status"></p>
         <ul id="todo-list" aria-label="TODO一覧"></ul>
-        <p id="empty" hidden>
-          まだTODOはありません。やることを追加しましょう。
-        </p>
-        <p class="help">タイトルを変更して「保存」を押すと更新できます。</p>
+        <p id="empty" hidden>TODOはありません。</p>
+        <p class="help">タイトルを編集したら「保存」を押してください。</p>
         <button id="retry" type="button" hidden>再読み込み</button>
       </section>
     </main>

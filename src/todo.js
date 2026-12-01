@@ -123,7 +123,7 @@ function listen() {
       $('list-status').textContent = `${labels[filter]}：${records.length}件`;
       $('empty').textContent =
         filter === 'all'
-          ? 'まだTODOはありません。やることを追加しましょう。'
+          ? 'TODOはありません。'
           : `${labels[filter]}のTODOはありません。`;
       $('empty').hidden = records.length !== 0;
     },
